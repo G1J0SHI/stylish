@@ -1,19 +1,30 @@
 name: stylish
-description: A set of UI elements and patterns with rules and guidelines.
-version: 0.1.0
+description: Composable design tokens, tonal color palettes, semantic ThemeExtensions, motion, and typography helpers for Flutter apps.
+version: 0.2.0
 
 homepage: https://G1Joshi.dev/docs/stylish/about/
 repository: https://github.com/G1J0SHI/stylish
+issue_tracker: https://github.com/G1J0SHI/stylish/issues
+
+topics:
+  - theme
+  - design-system
+  - colors
+  - typography
+  - ui
 
 environment:
-  sdk: ">=2.12.0 <3.0.0"
-  flutter: ">=1.17.0"
+  sdk: ^3.14.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.4.0
 
 dev_dependencies:
-  analysis_options: ^2.0.1
+  analysis_options: ^2.1.0
+  flutter_test:
+    sdk: flutter
 
 flutter:
