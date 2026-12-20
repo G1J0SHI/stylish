@@ -1,28 +1,12 @@
-*.class
-*.log
-*.pyc
-*.swp
+.dart_tool/
+.flutter-plugins-dependencies
+.github/
 .DS_Store
-.atom/
-.buildlog/
-.history
-.svn/
-migrate_working_dir/
 
-*.iml
-*.ipr
-*.iws
-.idea/
+build/
+coverage/
+**/doc/
+**/docs/
 
 pubspec.lock
-**/docs/
-.dart_tool/
-.packages
-build/
-
-android
-ios
-web
-linux
-macos
-windows
+example/pubspec.lock
